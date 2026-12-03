@@ -1,27 +1,36 @@
 {
-  "name": "Quadtrippy",
-  "short_name": "GOBLIN_OS",
-  "description": "Glitch art engine with bouncing quadtree physics",
-  "start_url": "./Quadtrippy.html",
+  "name": "IMG_7441",
+  "short_name": "IMG_7441",
+  "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
-  "orientation": "portrait-primary",
-  "background_color": "#000000",
-  "theme_color": "#39ff14",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3f3f3f",
+  "theme_color": "#3f3f3f",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23000' width='192' height='192'/%3E%3Ctext x='50%' y='50%' font-size='80' fill='%2339ff14' font-family='monospace' text-anchor='middle' dominant-baseline='middle'%3E◆%3C/text%3E%3C/svg%3E",
-      "sizes": "192x192",
+      "src": "icon.svg",
+      "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
-    }
-  ],
-  "screenshots": [
+    },
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'%3E%3Crect fill='%23000'/%3E%3Ctext x='50%' y='50%' fill='%2339ff14' font-size='60' text-anchor='middle'%3EGLITCH_ENGINE%3C/text%3E%3C/svg%3E",
-      "sizes": "540x720",
-      "type": "image/svg+xml",
-      "form_factor": "narrow"
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
